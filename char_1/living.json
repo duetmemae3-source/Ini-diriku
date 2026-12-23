@@ -1,0 +1,32 @@
+{
+  "living": {
+    "speed_px_per_sec": 55
+  },
+  "behaviors": {
+    "idle": {
+      "label_id": "Diam",
+      "label_en": "Idle",
+      "fps": 4,
+      "loop": true,
+      "move_horizontal": false,
+      "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/idle_neutral.png"
+      ]
+    },
+    "walk": {
+      "label_id": "Jalan",
+      "label_en": "Walk",
+      "fps": 8,
+      "loop": true,
+      "move_horizontal": true,
+      "speed_px_per_sec": 55,
+      "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/walk_1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/walk_2.png"
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/idle_neutral.png"
+      ]
+    }
+  }
+}
