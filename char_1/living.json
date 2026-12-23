@@ -1,6 +1,9 @@
 {
   "living": {
-    "speed_px_per_sec": 55
+    "speed_px_per_sec": 55,
+    "free_roam": false,
+    "center_screen": true,
+    "y_ratio": 0.84
   },
   "behaviors": {
     "idle": {
@@ -9,6 +12,8 @@
       "fps": 4,
       "loop": true,
       "move_horizontal": false,
+      "free_roam": false,
+      "center_screen": false,
       "frames": [
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
       ]
@@ -19,13 +24,15 @@
       "fps": 8,
       "loop": true,
       "move_horizontal": true,
+      "free_roam": true,
+      "center_screen": false,
       "speed_px_per_sec": 55,
       "frames": [
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/walk_1.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/walk_2.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
       ]
     }
   }
