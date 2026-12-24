@@ -34,6 +34,32 @@
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/walk_2.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
       ]
+    },
+    "sleep": {
+      "label_id": "Tidur",
+      "label_en": "Sleep",
+      "fps": 3,
+      "loop": true,
+      "move_horizontal": false,
+      "free_roam": false,
+      "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_2.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_3.png"
+      ]
+    },
+    "sit": {
+      "label_id": "Duduk",
+      "label_en": "Sit",
+      "fps": 4,
+      "loop": true,
+      "move_horizontal": false,
+      "free_roam": false,
+      "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_2.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_3.png"
+      ]
     }
   }
 }
