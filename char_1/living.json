@@ -36,8 +36,8 @@
       ]
     },
     "sleep": {
-      "label_id": "Tidur",
-      "label_en": "Sleep",
+      "label_id": "Tidur comingsoon",
+      "label_en": "Sleep comingsoon",
       "fps": 3,
       "loop": true,
       "move_horizontal": false,
