@@ -56,9 +56,23 @@
       "move_horizontal": false,
       "free_roam": false,
       "frames": [
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_1.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_2.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sit_3.png"
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit2.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit4.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit5.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit6.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit7.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit8.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit9.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit10.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit11.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit12.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit13.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
       ]
     }
   }
