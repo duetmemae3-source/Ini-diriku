@@ -36,8 +36,8 @@
       ]
     },
     "sleep": {
-      "label_id": "Tidur comingsoon",
-      "label_en": "Sleep comingsoon",
+      "label_id": "Tidur",
+      "label_en": "Sleep",
       "fps": 4,
       "loop": true,
       "move_horizontal": false,
@@ -78,6 +78,10 @@
           "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit1.png",
           "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit2.png",
           "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+          "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+          "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png"
+          "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit12.png",
+          "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit13.png",
           "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
         ],
         [
@@ -105,6 +109,10 @@
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit1.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit2.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit3.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit12.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/Sit13.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
       ]
     }
