@@ -43,6 +43,7 @@
       "move_horizontal": false,
       "free_roam": false,
       "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_1.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_2.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/sleep_3.png"
