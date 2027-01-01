@@ -15,7 +15,7 @@
       "free_roam": false,
       "center_screen": false,
       "frames": [
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png"
       ]
     },
     "walk": {
@@ -28,11 +28,11 @@
       "center_screen": false,
       "speed_px_per_sec": 55,
       "frames": [
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/walk_1.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/walk_2.png",
-        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_1/sprites/idle_neutral.png"
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/walk_1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/walk_2.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png"
       ]
     }
   }
