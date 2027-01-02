@@ -9,7 +9,7 @@
     "idle": {
       "label_id": "Diam",
       "label_en": "Idle",
-      "fps": 10,
+      "fps": 12,
       "loop": true,
       "move_horizontal": false,
       "free_roam": false,
