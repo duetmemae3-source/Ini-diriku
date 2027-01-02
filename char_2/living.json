@@ -9,12 +9,16 @@
     "idle": {
       "label_id": "Diam",
       "label_en": "Idle",
-      "fps": 4,
+      "fps": 8,
       "loop": true,
       "move_horizontal": false,
       "free_roam": false,
       "center_screen": false,
       "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png" 
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_1.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_2.png",
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_3.png",
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png"
       ]
     },
