@@ -41,5 +41,16 @@
         "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/idle_neutral.png"
       ]
     }
+  },
+  "reactions": {
+    "drag": {
+      "label_id": "Seret (Drag)",
+      "label_en": "Drag",
+      "fps": 8,
+      "loop": true,
+      "frames": [
+        "https://raw.githubusercontent.com/duetmemae3-source/Ini-diriku/main/char_2/sprites/drag_1.png"
+      ]
+    }
   }
 }
